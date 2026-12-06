@@ -1,0 +1,6 @@
+{
+  "name": "PERMAGE",
+  "description": "Premium Aesthetic Camera App with manual controls, live filters, video recording, gallery, and photo editor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
